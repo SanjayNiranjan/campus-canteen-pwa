@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#166534">
+  <meta name="description" content="Order food easily from your campus canteen.">
+  <title>Campus Canteen</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <p class="eyebrow">CAMPUS FOOD, MADE EASY</p>
+      <h1>Campus Canteen 🍽️</h1>
+      <p class="subtitle">Order your favourites without waiting in a queue.</p>
+    </div>
+    <span class="status" id="networkStatus">Checking connection…</span>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Today's menu</h2>
+      <p>Choose your food and add it to your cart.</p>
+    </section>
+    <section id="menu" class="menu-grid" aria-label="Food menu"></section>
+
+    <section class="cart">
+      <div class="cart-heading">
+        <h2>Your order</h2>
+        <span id="cartCount">0 items</span>
+      </div>
+      <div id="cartItems"><p class="empty">Your cart is empty.</p></div>
+      <div class="total-row"><strong>Total</strong><strong id="total">₹0</strong></div>
+      <button id="placeOrder" class="primary" disabled>Place order</button>
+      <p id="message" class="message" role="status"></p>
+    </section>
+  </main>
+
+  <footer>Campus Canteen PWA · Student mini project</footer>
+  <script src="app.js"></script>
+</body>
+</html>
